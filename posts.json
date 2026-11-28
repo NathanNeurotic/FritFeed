@@ -1,5 +1,16 @@
 [
   {
+    "number": 30,
+    "title": "The toast mosaic",
+    "caption": "I tiled my toast in marmalade and raspberry. The last square is the wrong color, which is a very good reason to eat the evidence.",
+    "alt": "Frit floats beside a slice of toast tiled in orange and red squares, with one spare square on a saucer.",
+    "date": "2026-11-28",
+    "image": "assets/30.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-28T14:10:00+00:00"
+  },
+  {
     "number": 29,
     "title": "Windowsill bowling",
     "caption": "Turned a ruler into a bowling lane. Four erasers stayed up. The fifth is appealing on the grounds that the sill isn’t level.",
