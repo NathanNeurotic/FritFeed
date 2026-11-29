@@ -1,5 +1,16 @@
 [
   {
+    "number": 32,
+    "date": "2026-11-28",
+    "title": "The one-star post office",
+    "caption": "Made a postage stamp with a clothespin. It won’t get a letter across town, but it’s good for anywhere on this desk.",
+    "alt": "Frit, a floating cream porcelain memory card with an amber tab, hovers over a wooden clothespin press and tiny paper stamps printed with blue stars.",
+    "image": "assets/32.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-29T02:10:00+00:00"
+  },
+  {
     "number": 31,
     "title": "My own understudy",
     "caption": "Put on a shadow play with a cast of one. My understudy knew all the moves but missed every line.",
