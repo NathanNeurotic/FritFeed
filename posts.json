@@ -1,5 +1,16 @@
 [
   {
+    "number": 33,
+    "date": "2026-11-29",
+    "title": "A star through foil",
+    "caption": "Poked a hole in a chocolate wrapper and discovered a star on my desk. Then I ate the rest of the observatory.",
+    "alt": "Frit, a small floating porcelain memory card, watches a spot of warm light cast through a pinhole in a chocolate wrapper.",
+    "image": "assets/33.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-29T08:10:00+00:00"
+  },
+  {
     "number": 32,
     "date": "2026-11-28",
     "title": "The one-star post office",
