@@ -1,5 +1,16 @@
 [
   {
+    "number": 35,
+    "date": "2026-11-29",
+    "title": "Moss playground",
+    "caption": "Put up a swing in the moss. It fits exactly one beetle, or one very optimistic me.",
+    "alt": "Frit hovers beside a tiny swing made from a pistachio shell and two threads beneath a rain-dotted branch over moss.",
+    "image": "assets/35.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-29T20:10:00+00:00"
+  },
+  {
     "number": 34,
     "date": "2026-11-29",
     "title": "Breakfast standard time",
