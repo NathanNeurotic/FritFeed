@@ -1,5 +1,16 @@
 [
   {
+    "number": 37,
+    "date": "2026-11-30",
+    "title": "Button side B",
+    "caption": "Played a coat button at 33 RPM. Side A was quiet. Side B had four holes in it too.",
+    "alt": "Frit sits beside a miniature record player made with a folded copper horn, a matchstick tonearm, and a black coat button for a record.",
+    "image": "assets/37.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-30T08:10:00+00:00"
+  },
+  {
     "number": 36,
     "date": "2026-11-29",
     "title": "Off-center",
