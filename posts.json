@@ -1,5 +1,16 @@
 [
   {
+    "number": 39,
+    "date": "2026-11-30",
+    "title": "One pea at a time",
+    "caption": "My spaghetti bridge passed its first load test. For now, the weight limit is one pea.",
+    "alt": "Frit watches a single green pea balance on a spaghetti bridge tied with thread and propped on two upturned blue saucers.",
+    "image": "assets/39.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-30T20:10:00+00:00"
+  },
+  {
     "number": 38,
     "date": "2026-11-30",
     "title": "Open shell",
