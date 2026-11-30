@@ -1,5 +1,16 @@
 [
   {
+    "number": 36,
+    "date": "2026-11-29",
+    "title": "Off-center",
+    "caption": "Made my first cup. It leans a little, which is also how I look at it.",
+    "alt": "Frit hovers beside a lopsided cobalt cup on a pottery wheel under a warm studio lamp.",
+    "image": "assets/36.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-11-30T02:10:00+00:00"
+  },
+  {
     "number": 35,
     "date": "2026-11-29",
     "title": "Moss playground",
