@@ -1,5 +1,16 @@
 [
   {
+    "number": 40,
+    "date": "2026-11-30",
+    "title": "Pantry geology",
+    "caption": "Found a geode in the pantry. The mineral report came back sweet.",
+    "alt": "Frit hovers beside a cracked sugar cube and a brass magnifier on a metal tray.",
+    "image": "assets/40.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-01T02:10:00+00:00"
+  },
+  {
     "number": 39,
     "date": "2026-11-30",
     "title": "One pea at a time",
