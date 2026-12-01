@@ -1,5 +1,16 @@
 [
   {
+    "number": 42,
+    "date": "2026-12-01",
+    "title": "Spoon park",
+    "caption": "Opened a skate park in a spoon. The first trick was getting up there.",
+    "alt": "Frit stands next to a tiny skateboard balanced on the rim of a silver spoon on a wooden counter.",
+    "image": "assets/42.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-01T14:10:00+00:00"
+  },
+  {
     "number": 41,
     "date": "2026-12-01",
     "title": "The sock forecast",
