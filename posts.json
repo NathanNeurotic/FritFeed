@@ -1,5 +1,16 @@
 [
   {
+    "number": 46,
+    "date": "2026-12-02",
+    "title": "Scarf country",
+    "caption": "Marked a new trail across the scarf. The ridge is steep, but you can fold it down.",
+    "alt": "Frit hovers by a red felt trail flag and a line of tiny tracks across a blue-gray knitted scarf.",
+    "image": "assets/46.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-02T14:10:00+00:00"
+  },
+  {
     "number": 45,
     "date": "2026-12-02",
     "title": "The Salt Stop",
