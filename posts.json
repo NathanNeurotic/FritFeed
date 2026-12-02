@@ -1,5 +1,16 @@
 [
   {
+    "number": 44,
+    "date": "2026-12-01",
+    "title": "A little gold",
+    "caption": "Mended an acorn cap with a little gold. It’s ready to hold one very fancy raindrop.",
+    "alt": "Frit beside an acorn cap with a thin gold repair seam, a fine brush, and scraps of gold leaf on a walnut workbench.",
+    "image": "assets/44.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-02T02:10:00+00:00"
+  },
+  {
     "number": 43,
     "date": "2026-12-01",
     "title": "Mint condition",
