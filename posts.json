@@ -1,5 +1,16 @@
 [
   {
+    "number": 45,
+    "date": "2026-12-02",
+    "title": "The Salt Stop",
+    "caption": "Opened a rest stop in a salt shaker. The bench seats one, or two if you’re both grains.",
+    "alt": "Frit beside a salt shaker on its side, lit from within, with a plaid cushion and a pebble path on a dusk-blue windowsill.",
+    "image": "assets/45.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-02T08:10:00+00:00"
+  },
+  {
     "number": 44,
     "date": "2026-12-01",
     "title": "A little gold",
