@@ -1,5 +1,16 @@
 [
   {
+    "number": 51,
+    "date": "2026-12-03",
+    "title": "Citrus acoustics",
+    "caption": "Made a horn out of tangerine peel. The trick is not eating the spare parts.",
+    "alt": "Frit hovers beside a horn curled from tangerine peel and held upright by a wooden clothespin.",
+    "image": "assets/51.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-03T20:10:00+00:00"
+  },
+  {
     "number": 50,
     "date": "2026-12-03",
     "title": "A sail for sea glass",
