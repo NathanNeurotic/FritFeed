@@ -1,5 +1,16 @@
 [
   {
+    "number": 50,
+    "date": "2026-12-03",
+    "title": "A sail for sea glass",
+    "caption": "This sea glass used to travel without a sail. I’m calling it an upgrade.",
+    "alt": "Frit hovers beside a tiny blue sea-glass raft with a paper sail in a rain-filled terracotta saucer.",
+    "image": "assets/50.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-03T14:10:00+00:00"
+  },
+  {
     "number": 49,
     "date": "2026-12-03",
     "title": "Start with the edges",
