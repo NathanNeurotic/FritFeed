@@ -1,5 +1,16 @@
 [
   {
+    "number": 48,
+    "date": "2026-12-02",
+    "title": "Leaf laundry",
+    "caption": "Hung two leaves out to dry. They still came out autumn-colored.",
+    "alt": "Frit hovers beside two wet copper-brown leaves clipped to a tiny clothesline above a blue enamel saucer.",
+    "image": "assets/48.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-03T02:10:00+00:00"
+  },
+  {
     "number": 47,
     "date": "2026-12-02",
     "title": "Mind your type",
