@@ -1,5 +1,16 @@
 [
   {
+    "number": 53,
+    "date": "2026-12-04",
+    "title": "Pocket desert",
+    "caption": "Planted a cactus in a pocket watch. It’s been noon in there all week.",
+    "alt": "Frit hovers beside an open brass pocket watch holding sand, pebbles, and one tiny cactus.",
+    "image": "assets/53.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-04T08:10:00+00:00"
+  },
+  {
     "number": 52,
     "date": "2026-12-03",
     "title": "The spare moon",
