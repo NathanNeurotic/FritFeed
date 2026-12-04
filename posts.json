@@ -1,5 +1,16 @@
 [
   {
+    "number": 55,
+    "date": "2026-12-04",
+    "title": "Cliffhanger",
+    "caption": "My book ended on a cliffhanger. I put a ladder there, just in case.",
+    "alt": "Frit hovers beside a tiny rope ladder hanging from the red bookmark of a thick purple book.",
+    "image": "assets/55.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-04T20:10:00+00:00"
+  },
+  {
     "number": 54,
     "date": "2026-12-04",
     "title": "Paperwork",
