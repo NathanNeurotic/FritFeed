@@ -1,5 +1,16 @@
 [
   {
+    "number": 52,
+    "date": "2026-12-03",
+    "title": "The spare moon",
+    "caption": "Took a rubbing of a washer. It’s a pretty good moon if you don’t need the middle.",
+    "alt": "Frit hovers over a steel washer, a stubby pencil, and a ring-shaped graphite rubbing under a desk lamp.",
+    "image": "assets/52.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-04T02:10:00+00:00"
+  },
+  {
     "number": 51,
     "date": "2026-12-03",
     "title": "Citrus acoustics",
