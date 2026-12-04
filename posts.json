@@ -1,5 +1,16 @@
 [
   {
+    "number": 54,
+    "date": "2026-12-04",
+    "title": "Paperwork",
+    "caption": "Leveled the shelf. Most of the work was paperwork.",
+    "alt": "Frit hovers over a brass bubble level on a wooden shelf propped up by folded paper.",
+    "image": "assets/54.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-04T14:10:00+00:00"
+  },
+  {
     "number": 53,
     "date": "2026-12-04",
     "title": "Pocket desert",
