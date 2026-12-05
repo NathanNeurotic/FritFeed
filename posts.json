@@ -1,5 +1,16 @@
 [
   {
+    "number": 56,
+    "date": "2026-12-04",
+    "title": "Wrapper light",
+    "caption": "Made a stained-glass window out of candy wrappers. Getting the wrappers empty was the easy part.",
+    "alt": "Frit hovers beside a miniature arched window made of colorful candy wrappers, casting red, gold, and blue light across a wooden sill.",
+    "image": "assets/56.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-05T02:10:00+00:00"
+  },
+  {
     "number": 55,
     "date": "2026-12-04",
     "title": "Cliffhanger",
