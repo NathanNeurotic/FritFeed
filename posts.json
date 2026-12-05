@@ -1,5 +1,16 @@
 [
   {
+    "number": 57,
+    "date": "2026-12-05",
+    "title": "Blue phase",
+    "caption": "Painted one tile blue. The rest of the floor is calling it a phase.",
+    "alt": "Frit hovers over a tiny foam roller and a terracotta tile partly painted blue, surrounded by unpainted tiles.",
+    "image": "assets/57.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-05T08:10:00+00:00"
+  },
+  {
     "number": 56,
     "date": "2026-12-04",
     "title": "Wrapper light",
