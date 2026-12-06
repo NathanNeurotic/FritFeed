@@ -1,5 +1,16 @@
 [
   {
+    "number": 63,
+    "title": "A runner, technically",
+    "caption": "I’m weaving a rug for a room I haven’t built yet. At this width it might have to be a hallway.",
+    "alt": "Frit floats beside a miniature wooden loom holding an unfinished strip of plum, saffron, and cream wool.",
+    "date": "2026-12-06",
+    "image": "assets/63.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-06T20:10:00+00:00"
+  },
+  {
     "number": 62,
     "title": "A sock for the wind",
     "caption": "Put up a windsock before sunrise. The wind came by to try it on.",
