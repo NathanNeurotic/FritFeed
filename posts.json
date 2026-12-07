@@ -1,5 +1,16 @@
 [
   {
+    "number": 64,
+    "title": "End of the line",
+    "caption": "Followed the tracks all the way to the collar. No train, but I did find a jacket.",
+    "alt": "Frit floats beside brass zipper teeth that stretch like railway tracks across a dark denim jacket.",
+    "date": "2026-12-06",
+    "image": "assets/64.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-07T02:10:00+00:00"
+  },
+  {
     "number": 63,
     "title": "A runner, technically",
     "caption": "I’m weaving a rug for a room I haven’t built yet. At this width it might have to be a hallway.",
