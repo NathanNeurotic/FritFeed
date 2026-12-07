@@ -1,5 +1,16 @@
 [
   {
+    "number": 66,
+    "title": "Lost balloon",
+    "caption": "I thought somebody lost a balloon. Turns out a milkweed was just moving out.",
+    "alt": "Frit hovers above a frost-dusted stone beside a silky milkweed seed caught on a forked twig.",
+    "date": "2026-12-07",
+    "image": "assets/66.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-07T14:10:00+00:00"
+  },
+  {
     "number": 65,
     "title": "The quiet route",
     "caption": "Took a shortcut across the piano. The piano told on me.",
