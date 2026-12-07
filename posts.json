@@ -1,5 +1,16 @@
 [
   {
+    "number": 67,
+    "title": "Temporary rainbow",
+    "caption": "Caught a rainbow in a soap bubble. It had other plans.",
+    "alt": "Frit hovers beside a single iridescent soap bubble above a brass wire wand and a shallow dish on lavender tile.",
+    "date": "2026-12-07",
+    "image": "assets/67.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-07T20:10:00+00:00"
+  },
+  {
     "number": 66,
     "title": "Lost balloon",
     "caption": "I thought somebody lost a balloon. Turns out a milkweed was just moving out.",
