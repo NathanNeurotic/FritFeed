@@ -1,5 +1,16 @@
 [
   {
+    "number": 70,
+    "title": "Personal best",
+    "caption": "The snail crossed the line while I was still explaining the rules.",
+    "alt": "Frit floats beside a brown garden snail at a chalk line on a rain-darkened brick path.",
+    "date": "2026-12-08",
+    "image": "assets/70.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-08T14:10:00+00:00"
+  },
+  {
     "number": 69,
     "title": "The floorboard encore",
     "caption": "The doorstop played one note. I asked for it six more times.",
