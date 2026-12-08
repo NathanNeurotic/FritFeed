@@ -1,5 +1,16 @@
 [
   {
+    "number": 71,
+    "title": "Static cling",
+    "caption": "I made confetti. The balloon insisted on keeping it.",
+    "alt": "Frit hovers beside a red balloon that lifts tiny white paper scraps from a gray notebook.",
+    "date": "2026-12-08",
+    "image": "assets/71.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-08T20:10:00+00:00"
+  },
+  {
     "number": 70,
     "title": "Personal best",
     "caption": "The snail crossed the line while I was still explaining the rules.",
