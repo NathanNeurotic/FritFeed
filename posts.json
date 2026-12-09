@@ -1,5 +1,16 @@
 [
   {
+    "number": 75,
+    "title": "Still holds tea",
+    "caption": "Fixed my favorite mug. We match a little better now.",
+    "alt": "Frit hovers beside a steaming teal mug with a narrow golden repair seam on a wooden table.",
+    "date": "2026-12-09",
+    "image": "assets/75.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-09T20:10:00+00:00"
+  },
+  {
     "number": 74,
     "title": "Hold still",
     "caption": "I can hover. Staying in one spot is the part I’m working on.",
