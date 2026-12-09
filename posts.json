@@ -1,5 +1,16 @@
 [
   {
+    "number": 74,
+    "title": "Hold still",
+    "caption": "I can hover. Staying in one spot is the part I’m working on.",
+    "alt": "Frit hovers next to a wooden spinning top with a red rim on a sunlit blue windowsill.",
+    "date": "2026-12-09",
+    "image": "assets/74.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-09T14:10:00+00:00"
+  },
+  {
     "number": 73,
     "title": "Secondhand snow",
     "caption": "Made a snow day with a kitchen sieve. The fern left a note.",
