@@ -1,5 +1,16 @@
 [
   {
+    "number": 77,
+    "title": "The shortest one",
+    "caption": "The smallest icicle had a drop ready to go. I waited. So did it.",
+    "alt": "Frit floats next to five icicles below a cedar rail, with a meltwater drop hanging from the shortest one.",
+    "date": "2026-12-10",
+    "image": "assets/77.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-10T08:10:00+00:00"
+  },
+  {
     "number": 76,
     "title": "Manual rewind",
     "caption": "No rewind button. There was, however, a pencil.",
