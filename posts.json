@@ -1,5 +1,16 @@
 [
   {
+    "number": 78,
+    "title": "Lost count",
+    "caption": "I was counting the kernels. Then they started interrupting.",
+    "alt": "Frit hovers beside a blue enamel pan as three pieces of popcorn hop past its glass lid.",
+    "date": "2026-12-10",
+    "image": "assets/78.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-10T14:10:00+00:00"
+  },
+  {
     "number": 77,
     "title": "The shortest one",
     "caption": "The smallest icicle had a drop ready to go. I waited. So did it.",
