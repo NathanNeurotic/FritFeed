@@ -1,5 +1,16 @@
 [
   {
+    "number": 76,
+    "title": "Manual rewind",
+    "caption": "No rewind button. There was, however, a pencil.",
+    "alt": "Frit hovers beside a translucent purple cassette with a yellow pencil in one reel and a loose curl of tape.",
+    "date": "2026-12-09",
+    "image": "assets/76.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-10T02:10:00+00:00"
+  },
+  {
     "number": 75,
     "title": "Still holds tea",
     "caption": "Fixed my favorite mug. We match a little better now.",
