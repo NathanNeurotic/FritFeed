@@ -1,5 +1,16 @@
 [
   {
+    "number": 84,
+    "title": "Night shift at the thimble",
+    "caption": "The observatory seats one. The sky didn’t mind.",
+    "alt": "Frit floats beside a tiny brass telescope and a silver thimble observatory on an indigo felt pad.",
+    "date": "2026-12-11",
+    "image": "assets/84.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-12T02:10:00+00:00"
+  },
+  {
     "number": 83,
     "title": "Pressed for later",
     "caption": "Saving a little green for a day that needs it.",
