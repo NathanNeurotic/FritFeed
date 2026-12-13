@@ -1,5 +1,16 @@
 [
   {
+    "number": 89,
+    "title": "The note that stayed",
+    "caption": "One note caught a bubble. I waited for it to finish.",
+    "alt": "Frit hovers by a frosted harmonica with an iridescent bubble lodged in one opening.",
+    "date": "2026-12-13",
+    "image": "assets/89.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-13T08:10:00+00:00"
+  },
+  {
     "number": 88,
     "title": "A different letter",
     "caption": "One key wouldn’t type. Turns out it was growing something.",
