@@ -1,5 +1,16 @@
 [
   {
+    "number": 90,
+    "title": "Fruit appraisal",
+    "caption": "The rubies are real. At least, the stain on the paper is.",
+    "alt": "Frit floats by a split pomegranate, a jeweler’s loupe and silver trays of ruby-red seeds.",
+    "date": "2026-12-13",
+    "image": "assets/90.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-13T14:10:00+00:00"
+  },
+  {
     "number": 89,
     "title": "The note that stayed",
     "caption": "One note caught a bubble. I waited for it to finish.",
