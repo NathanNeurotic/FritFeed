@@ -1,5 +1,16 @@
 [
   {
+    "number": 88,
+    "title": "A different letter",
+    "caption": "One key wouldn’t type. Turns out it was growing something.",
+    "alt": "Frit floats among antique typewriter keys beside a pink clover blossom growing in a missing key insert.",
+    "date": "2026-12-12",
+    "image": "assets/88.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-13T02:10:00+00:00"
+  },
+  {
     "number": 87,
     "title": "Under the cap",
     "caption": "Found a roof with gills. Rent appears to be one drop at a time.",
