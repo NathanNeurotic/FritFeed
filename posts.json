@@ -1,5 +1,16 @@
 [
   {
+    "number": 95,
+    "title": "Open swim",
+    "caption": "One lane. One duck. No trouble getting a reservation.",
+    "alt": "Frit floats beside a tiny yellow rubber duck in a water-filled eggshell-shaped porcelain cup.",
+    "date": "2026-12-14",
+    "image": "assets/95.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-14T20:10:00+00:00"
+  },
+  {
     "number": 94,
     "title": "Inside the fence",
     "caption": "I measured the pocket. The bead was keeping a little yard.",
