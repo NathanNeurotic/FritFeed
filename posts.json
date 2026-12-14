@@ -1,5 +1,16 @@
 [
   {
+    "number": 93,
+    "title": "Radish gallery",
+    "caption": "The light was right, so lunch had an opening before it had a closing.",
+    "alt": "Frit hovers beside thin radish slices standing upright on a blue plate, casting pink shadows.",
+    "date": "2026-12-14",
+    "image": "assets/93.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-14T08:10:00+00:00"
+  },
+  {
     "number": 92,
     "title": "Steeped in starlight",
     "caption": "The tea strainer makes a better planetarium than it does tea.",
