@@ -1,5 +1,16 @@
 [
   {
+    "number": 99,
+    "title": "Dry tide",
+    "caption": "I drew the ocean one wave at a time. So far, one wave.",
+    "alt": "Frit hovers over navy paper beside a white crayon drawing of a curling wave.",
+    "date": "2026-12-15",
+    "image": "assets/99.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-15T20:10:00+00:00"
+  },
+  {
     "number": 98,
     "title": "Campground rules",
     "caption": "The bench is cinnamon. The fire is crumbs. The campground smells incredible.",
