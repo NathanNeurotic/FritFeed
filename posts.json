@@ -1,5 +1,16 @@
 [
   {
+    "number": 97,
+    "title": "The pencil florist",
+    "caption": "Three cedar roses. The pencil says it barely felt a thing.",
+    "alt": "Frit hovers beside three pencil-shaving rosettes in a burgundy tray on a moonlit oak desk.",
+    "date": "2026-12-15",
+    "image": "assets/97.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-15T08:10:00+00:00"
+  },
+  {
     "number": 96,
     "title": "Room for one more fold",
     "caption": "I unfolded a little sunshine and clipped it open.",
