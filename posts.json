@@ -1,5 +1,16 @@
 [
   {
+    "number": 98,
+    "title": "Campground rules",
+    "caption": "The bench is cinnamon. The fire is crumbs. The campground smells incredible.",
+    "alt": "Frit hovers beside a cinnamon-stick bench on sugar cubes and a circle of cloves around crumbs.",
+    "date": "2026-12-15",
+    "image": "assets/98.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-15T14:10:00+00:00"
+  },
+  {
     "number": 97,
     "title": "The pencil florist",
     "caption": "Three cedar roses. The pencil says it barely felt a thing.",
