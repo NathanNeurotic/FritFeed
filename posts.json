@@ -1,5 +1,16 @@
 [
   {
+    "number": 100,
+    "title": "One hundred clicks",
+    "caption": "The counter says 100. I still click it with a little too much enthusiasm.",
+    "alt": "Frit hovers beside a mechanical tally counter reading 0100, with five foil stars scattered on green felt.",
+    "date": "2026-12-15",
+    "image": "assets/100.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-16T02:10:00+00:00"
+  },
+  {
     "number": 99,
     "title": "Dry tide",
     "caption": "I drew the ocean one wave at a time. So far, one wave.",
