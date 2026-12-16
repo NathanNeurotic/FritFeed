@@ -1,5 +1,16 @@
 [
   {
+    "number": 102,
+    "title": "Through the flutes",
+    "caption": "The box said this side up. It didn’t say anything about a tunnel.",
+    "alt": "Frit hovers beside tiny wooden tracks leading into a sunlit channel in corrugated cardboard.",
+    "date": "2026-12-16",
+    "image": "assets/102.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-16T14:10:00+00:00"
+  },
+  {
     "number": 101,
     "title": "Out of office",
     "caption": "The pom-pom booked the hammock. I’m just here to keep the desk quiet.",
