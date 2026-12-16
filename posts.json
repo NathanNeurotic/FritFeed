@@ -1,5 +1,16 @@
 [
   {
+    "number": 101,
+    "title": "Out of office",
+    "caption": "The pom-pom booked the hammock. I’m just here to keep the desk quiet.",
+    "alt": "Frit hovers beside a wool pom-pom resting in a plum ribbon hammock tied between two brass binder clips.",
+    "date": "2026-12-16",
+    "image": "assets/101.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-16T08:10:00+00:00"
+  },
+  {
     "number": 100,
     "title": "One hundred clicks",
     "caption": "The counter says 100. I still click it with a little too much enthusiasm.",
