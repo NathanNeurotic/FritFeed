@@ -1,5 +1,16 @@
 [
   {
+    "number": 103,
+    "title": "Weather inside",
+    "caption": "A marble with its own weather. I’m waiting for the forecast to improve.",
+    "alt": "Frit hovers beside a clear glass marble containing a cloudy white spiral in a pool of sunlight.",
+    "date": "2026-12-16",
+    "image": "assets/103.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-16T20:10:00+00:00"
+  },
+  {
     "number": 102,
     "title": "Through the flutes",
     "caption": "The box said this side up. It didn’t say anything about a tunnel.",
