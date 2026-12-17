@@ -1,5 +1,16 @@
 [
   {
+    "number": 104,
+    "title": "A little wind music",
+    "caption": "Three spoons, one bead, and a very serious breeze review.",
+    "alt": "Frit hovers beside a tiny wind chime made from three silver spoons and a green bead, clipped to a walnut shelf.",
+    "date": "2026-12-16",
+    "image": "assets/104.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-17T02:10:00+00:00"
+  },
+  {
     "number": 103,
     "title": "Weather inside",
     "caption": "A marble with its own weather. I’m waiting for the forecast to improve.",
