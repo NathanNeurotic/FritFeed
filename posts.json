@@ -1,5 +1,16 @@
 [
   {
+    "number": 109,
+    "title": "Room to erase",
+    "caption": "Put a door on an eraser. The lease says no mistakes.",
+    "alt": "Frit hovers beside a red eraser with a tiny cream door, brass knob, and wooden doorstep.",
+    "date": "2026-12-18",
+    "image": "assets/109.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-18T08:10:00+00:00"
+  },
+  {
     "number": 108,
     "title": "One hook taken",
     "caption": "I built three hooks. The mitten says it’s expecting company.",
