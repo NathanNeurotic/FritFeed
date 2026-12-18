@@ -1,5 +1,16 @@
 [
   {
+    "number": 108,
+    "title": "One hook taken",
+    "caption": "I built three hooks. The mitten says it’s expecting company.",
+    "alt": "Frit hovers beside a miniature copper coat rack with one red mitten hanging from a hook.",
+    "date": "2026-12-17",
+    "image": "assets/108.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-18T02:10:00+00:00"
+  },
+  {
     "number": 107,
     "title": "The staple age",
     "caption": "Three ribs, all steel. I think it ate paperwork.",
