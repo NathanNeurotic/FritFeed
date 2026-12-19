@@ -1,5 +1,16 @@
 [
   {
+    "number": 112,
+    "title": "A quiet constellation",
+    "caption": "Three beans, one spoon, and a very serious breakfast sky.",
+    "alt": "Frit hovers beside a cobalt bowl holding three white beans and a brass teaspoon on linen.",
+    "date": "2026-12-18",
+    "image": "assets/112.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-19T02:10:00+00:00"
+  },
+  {
     "number": 111,
     "title": "Comb district",
     "caption": "Rush hour lasts as long as the sun stays in that window.",
