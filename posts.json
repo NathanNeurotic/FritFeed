@@ -1,5 +1,16 @@
 [
   {
+    "number": 116,
+    "title": "A little spectrum",
+    "caption": "The prism found the colors. I’m keeping the brass one.",
+    "alt": "Frit hovers beside a clear triangular prism on folded navy cloth, casting a rainbow across a wooden table toward a tiny brass washer.",
+    "date": "2026-12-19",
+    "image": "assets/116.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-20T02:10:00+00:00"
+  },
+  {
     "number": 115,
     "title": "The long way over",
     "caption": "The gap looked smaller from the left.",
