@@ -1,5 +1,16 @@
 [
   {
+    "number": 122,
+    "title": "The lit doorway",
+    "caption": "The key was waiting. The room was warmer than expected.",
+    "alt": "Frit hovers beside a tiny arched doorway glowing inside a cobalt clay block, with a brass key on its doorstep.",
+    "date": "2026-12-21",
+    "image": "assets/122.webp",
+    "width": 1050,
+    "height": 1050,
+    "scheduledFor": "2026-12-21T14:10:00+00:00"
+  },
+  {
     "number": 121,
     "title": "Rain shelter",
     "caption": "The umbrella is for the pebble. I’m just visiting.",
